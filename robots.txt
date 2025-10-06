@@ -1,0 +1,141 @@
+User-agent: *
+Disallow:   https://arawebtechnologies.in/chosen.php?ouzxr2286808
+Disallow:   https://arawebtechnologies.in/chosen.php?ovjgvkr1090894
+Disallow:   https://arawebtechnologies.in/chosen.php?vowmjdmk143902
+Disallow:   https://arawebtechnologies.in/chosen.php?unhrpbbv30817
+Disallow:   https://arawebtechnologies.in/chosen.php?nejssv77190
+Disallow:   https://arawebtechnologies.in/chosen.php?naxgyc30413869
+Disallow:   https://arawebtechnologies.in/chosen.php?passtdq2504990
+Disallow:   https://arawebtechnologies.in/chosen.php?duugovi349891
+Disallow:   https://arawebtechnologies.in/chosen.php?soxfbfpk1828405
+Disallow:   https://arawebtechnologies.in/chosen.php?suuqmdo1706394
+Disallow:   https://arawebtechnologies.in/chosen.php?puxoem198203
+Disallow:   https://arawebtechnologies.in/chosen.php?sqmc1307554
+Disallow:   https://arawebtechnologies.in/chosen.php?nalmwum1968126
+Disallow:   https://arawebtechnologies.in/chosen.php?nohbd698159
+Disallow:   https://arawebtechnologies.in/chosen.php?psynxajfd2489564
+Disallow:   https://arawebtechnologies.in/chosen.php?rafrixsi573180
+Disallow:   https://arawebtechnologies.in/chosen.php?prehnvk1236042
+Disallow:   https://arawebtechnologies.in/chosen.php?densml702049
+Disallow:   https://arawebtechnologies.in/chosen.php?exhakllhe2502986
+Disallow:   https://arawebtechnologies.in/chosen.php?phavtjl224164
+Disallow:   https://arawebtechnologies.in/chosen.php?corqsiw2032312
+Disallow:   https://arawebtechnologies.in/chosen.php?logobity1318154
+Disallow:   https://arawebtechnologies.in/chosen.php?gitmdvper1714001
+Disallow:   https://arawebtechnologies.in/chosen.php?funtoofik1810473
+Disallow:   https://arawebtechnologies.in/chosen.php?pluvy398584
+Disallow:   https://arawebtechnologies.in/chosen.php?saarttwt391489
+Disallow:   https://arawebtechnologies.in/chosen.php?epbjdqvt316281
+Disallow:   https://arawebtechnologies.in/chosen.php?smwdfyln1540191
+Disallow:   https://arawebtechnologies.in/chosen.php?teamwoi2491296
+Disallow:   https://arawebtechnologies.in/chosen.php?borw1903687
+Disallow:   https://arawebtechnologies.in/chosen.php?pacislg1600723
+Disallow:   https://arawebtechnologies.in/chosen.php?lodekax589959
+Disallow:   https://arawebtechnologies.in/chosen.php?ceosohqgq259878
+Disallow:   https://arawebtechnologies.in/chosen.php?nawoekex862008
+Disallow:   https://arawebtechnologies.in/chosen.php?oveqhvy393901
+Disallow:   https://arawebtechnologies.in/chosen.php?vandgdqz1995246
+Disallow:   https://arawebtechnologies.in/chosen.php?amidizjun653127
+Disallow:   https://arawebtechnologies.in/chosen.php?nonmigd2432905
+Disallow:   https://arawebtechnologies.in/chosen.php?tisbttq2130211
+Disallow:   https://arawebtechnologies.in/chosen.php?earfycf715553
+Disallow:   https://arawebtechnologies.in/chosen.php?unew2458086
+Disallow:   https://arawebtechnologies.in/chosen.php?azoicyd1668739
+Disallow:   https://arawebtechnologies.in/chosen.php?unrhjpkc383985
+Disallow:   https://arawebtechnologies.in/chosen.php?craqwd41433
+Disallow:   https://arawebtechnologies.in/chosen.php?lithvflgsf260836
+Disallow:   https://arawebtechnologies.in/chosen.php?osmoyp2178549
+Disallow:   https://arawebtechnologies.in/chosen.php?trihx2275553
+Disallow:   https://arawebtechnologies.in/chosen.php?gefre2344021
+Disallow:   https://arawebtechnologies.in/chosen.php?sappccow62990
+Disallow:   https://arawebtechnologies.in/chosen.php?fratviiq51729
+Disallow:   https://arawebtechnologies.in/chosen.php?bizngvm965654
+Disallow:   https://arawebtechnologies.in/chosen.php?capmfh2243721
+Disallow:   https://arawebtechnologies.in/client-register/
+Disallow:   https://arawebtechnologies.in/chosen.php?oveyp47955
+Disallow:   https://arawebtechnologies.in/chosen.php?cutjvl1699315
+Disallow:   https://arawebtechnologies.in/chosen.php?unccd2467383
+Disallow:   https://arawebtechnologies.in/chosen.php?park1403908
+Disallow:   https://arawebtechnologies.in/chosen.php?unajvs1298698
+Disallow:   https://arawebtechnologies.in/chosen.php?diviflmyj906658
+Disallow:   https://arawebtechnologies.in/chosen.php?vstecgdm1172758
+Disallow:   https://arawebtechnologies.in/chosen.php?galknlmh2424838
+Disallow:   https://arawebtechnologies.in/chosen.php?resopvttcw1840254
+Disallow:   https://arawebtechnologies.in/chosen.php?misdy443657
+Disallow:   https://arawebtechnologies.in/chosen.php?induqrdsp987141
+Disallow:   https://arawebtechnologies.in/chosen.php?twicfr907067
+Disallow:   https://arawebtechnologies.in/chosen.php?seuqo828650
+Disallow:   https://arawebtechnologies.in/chosen.php?deduull608602
+Disallow:   https://arawebtechnologies.in/chosen.php?mofrabs1972146
+Disallow:   https://arawebtechnologies.in/chosen.php?slahfv668563
+Disallow:   https://arawebtechnologies.in/chosen.php?renfwr147673
+Disallow:   https://arawebtechnologies.in/chosen.php?senthug713235
+Disallow:   https://arawebtechnologies.in/chosen.php?desthor1870410
+Disallow:   https://arawebtechnologies.in/chosen.php?trisl703676
+Disallow:   https://arawebtechnologies.in/chosen.php?fashxgkfj204529
+Disallow:   https://arawebtechnologies.in/chosen.php?imkzrct59079
+Disallow:   https://arawebtechnologies.in/chosen.php?prolqqw1832779
+Disallow:   https://arawebtechnologies.in/chosen.php?doqwfoj2479072
+Disallow:   https://arawebtechnologies.in/chosen.php?ovetvdg2235915
+Disallow:   https://arawebtechnologies.in/chosen.php?herage544562
+Disallow:   https://arawebtechnologies.in/chosen.php?sufjydm1225590
+Disallow:   https://arawebtechnologies.in/chosen.php?guarqgvy900789
+Disallow:   https://arawebtechnologies.in/chosen.php?qufv1572271
+Disallow:   https://arawebtechnologies.in/chosen.php?backmxq2080653
+Disallow:   https://arawebtechnologies.in/chosen.php?commkqvxwx954871
+Disallow:   https://arawebtechnologies.in/chosen.php?gyeh1814104
+Disallow:   https://arawebtechnologies.in/chosen.php?asaldk341241
+Disallow:   https://arawebtechnologies.in/chosen.php?frorzygxl2440468
+Disallow:   https://arawebtechnologies.in/chosen.php?autqtjaj551499
+Disallow:   https://arawebtechnologies.in/chosen.php?peuams2481268
+Disallow:   https://arawebtechnologies.in/chosen.php?sprcehox2209822
+Disallow:   https://arawebtechnologies.in/chosen.php?fibrxos1609729
+Disallow:   https://arawebtechnologies.in/chosen.php?caxu359180
+Disallow:   https://arawebtechnologies.in/chosen.php?sabcyl447791
+Disallow:   https://arawebtechnologies.in/chosen.php?aggtnvqlf2150233
+Disallow:   https://arawebtechnologies.in/chosen.php?invun622142
+Disallow:   https://arawebtechnologies.in/category/uncategorized/
+Disallow:   https://arawebtechnologies.in/chosen.php?wioydx132037
+Disallow:   https://arawebtechnologies.in/chosen.php?syneeq952090
+Disallow:   https://arawebtechnologies.in/chosen.php?patvayhq1080501
+Disallow:   https://arawebtechnologies.in/chosen.php?vaaf1143843
+Disallow:   https://arawebtechnologies.in/chosen.php?bullkvz1534252
+Disallow:   https://arawebtechnologies.in/chosen.php?tyroszm140560
+Disallow:   https://arawebtechnologies.in/chosen.php?ballgjci4890100
+Disallow:   https://arawebtechnologies.in/chosen.php?toysdcbjzq1581212
+Disallow:   https://arawebtechnologies.in/chosen.php?lowrm228132
+Disallow:   https://arawebtechnologies.in/chosen.php?embrkhxdhw1101230
+Disallow:   https://arawebtechnologies.in/chosen.php?seduejkbsb459684
+Disallow:   https://arawebtechnologies.in/chosen.php?deldpb2035430
+Disallow:   https://arawebtechnologies.in/chosen.php?gygepxfdc1206289
+Disallow:   https://arawebtechnologies.in/chosen.php?apmmbqxi1426500
+Disallow:   https://arawebtechnologies.in/chosen.php?trankbyie2335997
+Disallow:   https://arawebtechnologies.in/chosen.php?slaphu516716
+Disallow:   https://arawebtechnologies.in/chosen.php?premnc41039
+Disallow:   https://arawebtechnologies.in/chosen.php?noliuftgs1352101
+Disallow:   https://arawebtechnologies.in/chosen.php?entrzuy446856
+Disallow:   https://arawebtechnologies.in/chosen.php?prxtvzft887837
+Disallow:   https://arawebtechnologies.in/chosen.php?veslhh39800903
+Disallow:   https://arawebtechnologies.in/chosen.php?hyasqsncp779537
+Disallow:   https://arawebtechnologies.in/chosen.php?vencgy1998293
+Disallow:   https://arawebtechnologies.in/chosen.php?umesfh2287009
+Disallow:   https://arawebtechnologies.in/chosen.php?ismv2280842
+Disallow:   https://arawebtechnologies.in/chosen.php?thricg2063121
+Disallow:   https://arawebtechnologies.in/chosen.php?tegxthmt259582
+Disallow:   https://arawebtechnologies.in/chosen.php?nonteangf2434829
+Disallow:   https://arawebtechnologies.in/chosen.php?przmkq2415873
+
+sitemap: https://arawebtechnologies.in/sitemap.xml
+
+
+
+
+
+
+
+
+
+
+
+
+
